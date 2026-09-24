@@ -94,6 +94,7 @@ In 2026, **Synthetic Data** has moved from an experimental niche to a foundation
 - **[Faker](https://github.com/joke2k/faker)** — The industry-standard "fake data" generator for basic PII (names, addresses).
 - **[Synthea](https://github.com/synthetichealth/synthea)** — Realistic **synthetic patient records** for healthcare developers.
 - **[Mimesis](https://github.com/lk-geimfari/mimesis)** — Fast, multilingual fake data generation.
+- **[Mock Jutsu](https://github.com/altansayan/mock-jutsu-api)** — Checksum-valid financial and identity test data (IBAN MOD-97, Luhn-valid card numbers, TCKN, ISIN), plus real registered BIC/SWIFT codes — every value passes real validation, not just format-plausible.
 - **[DoppelGANger](https://github.com/fjxmlzn/DoppelGANger)** — GAN-based generation for time-series and sensor data.
 
 ---
