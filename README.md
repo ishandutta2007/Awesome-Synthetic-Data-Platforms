@@ -66,6 +66,7 @@ In 2026, **Synthetic Data** has moved from an experimental niche to a foundation
 - **[YData Fabric](https://ydata.ai/)** — Focuses on data quality, profiling, and fixing class imbalances for ML training.
 - **[Synthesis AI](https://synthesis.ai/)** — Leading provider of **synthetic computer vision** data (3D humans, cinematic quality) for AR/VR and robotics.
 - **[MDClone](https://www.mdclone.com/)** — Specialized in **healthcare synthetic data** for research and clinical trials without compromising patient privacy.
+- **[DataSimula](https://datasimula.com/)** — A hosted browser tool for reproducible test fixtures. Generates linked fictional tables and exports CSV, JSON, JSONL or SQLite SQL.
 
 ---
 
